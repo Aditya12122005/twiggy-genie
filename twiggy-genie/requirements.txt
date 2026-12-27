@@ -1,0 +1,9 @@
+fastapi==0.141.1
+mcp==1.29.0
+uvicorn==0.52.1
+httpx==0.28.1
+pydantic==2.13.4
+psycopg[binary]==3.3.11
+psycopg-pool==3.3.4
+google-auth[requests]==2.63.7
+reportlab==4.4.10

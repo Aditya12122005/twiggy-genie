@@ -1,0 +1,8 @@
+frontend/
+data/**/*.csv
+.venv/
+*.db*
+.env*
+__pycache__/
+.codex/
+generated_images/

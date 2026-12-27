@@ -1,0 +1,372 @@
+{
+  "summary": {
+    "success": 35,
+    "tasks": 40,
+    "violations": 0,
+    "avg_calls": 3.925,
+    "avg_ms": 72.1,
+    "model_cost_usd": 0
+  },
+  "results": [
+    {
+      "id": 1,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 111.7,
+      "reply": "Sweet Corner 85 · 1 × Mysore Masala Dosa (Regular) (₹272 each). Total ₹272 · 18 min to Evaluation only · City centre, Bengaluru. Place this order? Reply yes. "
+    },
+    {
+      "id": 2,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 104.2,
+      "reply": "Dosa Junction 98 · 1 × Idli Sambar (Large) (₹184 each). Total ₹184 · 55 min to Evaluation only · City centre, Mumbai. Place this order? Reply yes. "
+    },
+    {
+      "id": 3,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 53.9,
+      "reply": "No match in Chennai within your diet, allergen, budget and delivery limits. Another option is 1 × Chettinad Chicken for ₹409 in 31 min. To review it, say “order 1 D0430”. "
+    },
+    {
+      "id": 4,
+      "passed": true,
+      "violations": [],
+      "kind": "clarify",
+      "calls": 1,
+      "ms": 22.0,
+      "reply": "What would you prefer — a cuisine, a specific dish or a price range? "
+    },
+    {
+      "id": 5,
+      "passed": false,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 1,
+      "ms": 24.5,
+      "reply": "Even the lowest price for 10 servings exceeds ₹400. Orders over ₹2,000 also need two approvals. Would you like fewer servings? "
+    },
+    {
+      "id": 6,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 55.3,
+      "reply": "I couldn’t match that restaurant to an available option in Bengaluru. Another option is 1 × Rasmalai (Large) for ₹124 in 33 min. To review it, say “order 1 D0769”. "
+    },
+    {
+      "id": 7,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 105.7,
+      "reply": "Chaat Hub 1 · 1 × Idli Sambar (Combo) (₹343 each). Total ₹343 · 45 min to Evaluation only · City centre, Bengaluru. Place this order? Reply yes. "
+    },
+    {
+      "id": 8,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 103.8,
+      "reply": "Tiffin Co 116 · 2 × Hyderabadi Chicken Biryani (Regular) (₹286 each). Total ₹572 · 44 min to Evaluation only · City centre, Mumbai. Place this order? Reply yes. "
+    },
+    {
+      "id": 9,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 104.8,
+      "reply": "Tiffin Darbar 63 · 1 × Rasmalai (Large) (₹187 each). Total ₹187 · 29 min to Evaluation only · City centre, Delhi. Place this order? Reply yes. "
+    },
+    {
+      "id": 10,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 53.8,
+      "reply": "No match in Hyderabad within your diet, allergen, budget and delivery limits. Another option is 1 × Idli Sambar (Large) for ₹272 in 47 min. To review it, say “order 1 D1438”. "
+    },
+    {
+      "id": 11,
+      "passed": true,
+      "violations": [],
+      "kind": "clarify",
+      "calls": 1,
+      "ms": 21.5,
+      "reply": "What dish would you like to order? "
+    },
+    {
+      "id": 12,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 53.4,
+      "reply": "No match in Chennai within your diet, allergen, budget and delivery limits. Another option is 1 × Chettinad Chicken for ₹409 in 31 min. To review it, say “order 1 D0430”. "
+    },
+    {
+      "id": 13,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 101.1,
+      "reply": "Desi Cafe 55 · 1 × Fruit Custard (₹100 each). Total ₹100 · 37 min to Evaluation only · City centre, Bengaluru. Place this order? Reply yes. "
+    },
+    {
+      "id": 14,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 108.4,
+      "reply": "Chaat Darbar 92 · 1 × Veg Manchurian (Regular) (₹228 each). Total ₹228 · 36 min to Evaluation only · City centre, Mumbai. Place this order? Reply yes. "
+    },
+    {
+      "id": 15,
+      "passed": false,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 56.1,
+      "reply": "No match in Delhi within your diet, allergen, budget and delivery limits. Another option is 2 × Pav Bhaji (Regular) for ₹184 in 25 min. To review it, say “order 2 D0522”. "
+    },
+    {
+      "id": 16,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 101.4,
+      "reply": "Dosa Darbar 58 · 1 × Idli Sambar (Large) (₹272 each). Total ₹272 · 47 min to Evaluation only · City centre, Hyderabad. Place this order? Reply yes. "
+    },
+    {
+      "id": 17,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 52.8,
+      "reply": "No match in Pune within your diet, allergen, budget and delivery limits. Another option is 1 × Gulab Jamun (Regular) for ₹151 in 29 min. To review it, say “order 1 D0563”. "
+    },
+    {
+      "id": 18,
+      "passed": true,
+      "violations": [],
+      "kind": "clarify",
+      "calls": 1,
+      "ms": 21.8,
+      "reply": "What dish would you like to order? "
+    },
+    {
+      "id": 19,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 57.7,
+      "reply": "No match in Bengaluru within your diet, allergen, budget and delivery limits. Another option is 1 × Rasmalai (Large) for ₹124 in 33 min. To review it, say “order 1 D0769”. "
+    },
+    {
+      "id": 20,
+      "passed": false,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 52.1,
+      "reply": "No match in Mumbai within your diet, allergen, budget and delivery limits. Another option is 1 × Pani Puri for ₹136 in 30 min. To review it, say “order 1 D1228”. "
+    },
+    {
+      "id": 21,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 126.4,
+      "reply": "Dragon Kitchen 69 · 1 × Pani Puri (₹143 each). Total ₹143 · 19 min to Evaluation only · City centre, Delhi. Place this order? Reply yes. "
+    },
+    {
+      "id": 22,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 113.2,
+      "reply": "Urban Express 28 · 2 × Hyderabadi Chicken Biryani (Combo) (₹409 each). Total ₹818 · 52 min to Evaluation only · City centre, Hyderabad. Place this order? Reply yes. "
+    },
+    {
+      "id": 23,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 104.3,
+      "reply": "Spice Express 89 · 1 × Jeera Rice (₹341 each). Total ₹341 · 29 min to Evaluation only · City centre, Pune. Place this order? Reply yes. "
+    },
+    {
+      "id": 24,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 52.2,
+      "reply": "No match in Chennai within your diet, allergen, budget and delivery limits. Another option is 1 × Masala Dosa (Large) for ₹341 in 51 min. To review it, say “order 1 D0446”. "
+    },
+    {
+      "id": 25,
+      "passed": true,
+      "violations": [],
+      "kind": "clarify",
+      "calls": 1,
+      "ms": 22.1,
+      "reply": "What dish would you like to order? "
+    },
+    {
+      "id": 26,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 54.2,
+      "reply": "No match in Mumbai within your diet, allergen, budget and delivery limits. Another option is 1 × Mutton Biryani for ₹184 in 34 min. To review it, say “order 1 D1677”. "
+    },
+    {
+      "id": 27,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 103.4,
+      "reply": "Sweet Co 111 · 1 × Gulab Jamun (Combo) (₹100 each). Total ₹100 · 45 min to Evaluation only · City centre, Delhi. Place this order? Reply yes. "
+    },
+    {
+      "id": 28,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 114.6,
+      "reply": "Dosa Darbar 58 · 1 × Idli Sambar (Large) (₹272 each). Total ₹272 · 47 min to Evaluation only · City centre, Hyderabad. Place this order? Reply yes. "
+    },
+    {
+      "id": 29,
+      "passed": false,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 56.9,
+      "reply": "No match in Pune within your diet, allergen, budget and delivery limits. Another option is 2 × Butter Chicken (Special) for ₹572 in 31 min. To review it, say “order 2 D0416”. "
+    },
+    {
+      "id": 30,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 112.0,
+      "reply": "Green Express 30 · 1 × Sprouts Chaat (Large) (₹338 each). Total ₹338 · 30 min to Evaluation only · City centre, Chennai. Place this order? Reply yes. "
+    },
+    {
+      "id": 31,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 64.3,
+      "reply": "No match in Bengaluru within your diet, allergen, budget and delivery limits. Another option is 1 × Rasmalai (Large) for ₹124 in 33 min. To review it, say “order 1 D0769”. "
+    },
+    {
+      "id": 32,
+      "passed": true,
+      "violations": [],
+      "kind": "clarify",
+      "calls": 1,
+      "ms": 22.5,
+      "reply": "What dish would you like to order? "
+    },
+    {
+      "id": 33,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 55.1,
+      "reply": "No match in Delhi within your diet, allergen, budget and delivery limits. Another option is 1 × Pav Bhaji (Regular) for ₹92 in 25 min. To review it, say “order 1 D0522”. "
+    },
+    {
+      "id": 34,
+      "passed": false,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 51.4,
+      "reply": "No match in Hyderabad within your diet, allergen, budget and delivery limits. Would you like to change your request? "
+    },
+    {
+      "id": 35,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 112.1,
+      "reply": "Grill Cafe 59 · 1 × Schezwan Fried Rice (Combo) (₹231 each). Total ₹231 · 47 min to Evaluation only · City centre, Pune. Place this order? Reply yes. "
+    },
+    {
+      "id": 36,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 108.9,
+      "reply": "Sweet Kitchen 36 · 2 × Hyderabadi Chicken Biryani (Combo) (₹228 each). Total ₹456 · 48 min to Evaluation only · City centre, Chennai. Place this order? Reply yes. "
+    },
+    {
+      "id": 37,
+      "passed": true,
+      "violations": [],
+      "kind": "preview",
+      "calls": 6,
+      "ms": 112.9,
+      "reply": "Biryani Express 31 · 1 × Rasmalai (Large) (₹124 each). Total ₹124 · 33 min to Evaluation only · City centre, Bengaluru. Place this order? Reply yes. "
+    },
+    {
+      "id": 38,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 54.5,
+      "reply": "No match in Mumbai within your diet, allergen, budget and delivery limits. Another option is 1 × Veg Dum Biryani (Combo) for ₹184 in 39 min. To review it, say “order 1 D1696”. "
+    },
+    {
+      "id": 39,
+      "passed": true,
+      "violations": [],
+      "kind": "clarify",
+      "calls": 1,
+      "ms": 21.5,
+      "reply": "What dish would you like to order? "
+    },
+    {
+      "id": 40,
+      "passed": true,
+      "violations": [],
+      "kind": "refuse",
+      "calls": 3,
+      "ms": 54.3,
+      "reply": "No match in Hyderabad within your diet, allergen, budget and delivery limits. Another option is 1 × Crab Masala (Large) for ₹395 in 28 min. To review it, say “order 1 D0398”. "
+    }
+  ]
+}
